@@ -1,0 +1,20 @@
+    1  ls
+    2  ls -
+    3  ls -a
+    4  exit
+    5  /etc/passwd
+    6  /etc/shadow
+    7  /var/log
+    8  ssh-keygen -t ed25519
+    9  ls -l .ssh/
+   10  sudo systemctl status sshd
+   11  cat .ssh/id_ed25519.pub
+   12  git clone git@github.com:santiago-26utn/vmvagrant_repo.git
+   13  ls
+   14  cd vmvagrant_repo
+   15  ls
+   16  archivo1.txt
+   17  gitt status
+   18  git add
+   19  vmvagrant_repo$ history > historial.txt
+   20  history > historial.txt
